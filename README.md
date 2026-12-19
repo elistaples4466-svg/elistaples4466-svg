@@ -7,6 +7,11 @@ some interactive fiction.
 
 ## Biomedical instrumentation
 
+- **[Neonatal warming and temperature monitor](https://github.com/elistaples4466-svg/neonatal-warmer)**:
+  a heated swaddle with an armpit skin sensor and closed-loop control, run from
+  a USB-C power bank, for health centres in rural Nigeria that lack incubators
+  and steady power. BME 3300 design project; the heater has a thermal cutoff
+  that works independently of the code.
 - **[ECG acquisition system](https://github.com/elistaples4466-svg/ecg-daq)**:
   a single-lead ECG (AD623 front end and an Arduino) with a Python pipeline
   for beat detection, heart rate and HRV. The QRS detector scores 99.87%
@@ -59,14 +64,10 @@ some interactive fiction.
   laid out as a museum catalogue, about a collector and Napoleon's death mask.
   [Read](https://elistaples4466-svg.github.io/gilt/)
 
-## Team projects and internship
+## Internship
 
-- **Neonatal warming and temperature monitor**: a heated swaddle with an
-  armpit sensor, run from a power bank, for health centres in rural Nigeria
-  that lack incubators and steady power. Team project for BME 3300; the repo
-  is private for now.
-- **MedTechIn**: an internship working on portable ultrasound devices. That
-  work stays with the lab, so there's no code from it here.
+- **MedTechIn**: portable ultrasound devices. That work stays with the lab, so
+  there's no code from it here.
 
 ## Tools
 
