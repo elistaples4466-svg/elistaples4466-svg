@@ -7,11 +7,11 @@ some interactive fiction.
 
 ## Biomedical instrumentation
 
-- **[Neonatal warming and temperature monitor]**:
-  a heated swaddle with an armpit skin sensor and closed-loop control, run from
+- **Neonatal warming and temperature monitor**:
+  a heated swaddle pad with an armpit sensor and closed-loop control, run from
   a USB-C power bank, for health centres in rural Nigeria that lack incubators
-  and steady power. BME 3300 design project; the heater has a thermal cutoff
-  that works independently of the code.
+  and steady power. BME 3300 team design project, built and bench tested. It
+  still needs a hardware heater cutoff, so it isn't ready to use on a baby.
 - **[ECG acquisition system](https://github.com/elistaples4466-svg/ecg-daq)**:
   a single-lead ECG (AD623 front end and an Arduino) with a Python pipeline
   for beat detection, heart rate and HRV. The QRS detector scores 99.87%
