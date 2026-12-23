@@ -7,9 +7,9 @@ some interactive fiction.
 
 ## Biomedical instrumentation
 
-- **Neonatal warming and temperature monitor**:
+- **[Neonatal warming and temperature monitor](https://github.com/elistaples4466-svg/neonatal-warmer)**:
   a heated swaddle pad with an armpit sensor and closed-loop control, run from
-  a USB-C power bank, for health centres in rural Nigeria that lack incubators
+  a USB-C power bank, for health centers in rural Nigeria that lack incubators
   and steady power. BME 3300 team design project, built and bench tested. It
   still needs a hardware heater cutoff, so it isn't ready to use on a baby.
 - **[ECG acquisition system](https://github.com/elistaples4466-svg/ecg-daq)**:
