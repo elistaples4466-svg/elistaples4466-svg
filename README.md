@@ -7,7 +7,7 @@ some interactive fiction.
 
 ## Biomedical instrumentation
 
-- **[Neonatal warming and temperature monitor](https://github.com/elistaples4466-svg/neonatal-warmer)**:
+- **[Neonatal warming and temperature monitor]**:
   a heated swaddle with an armpit skin sensor and closed-loop control, run from
   a USB-C power bank, for health centres in rural Nigeria that lack incubators
   and steady power. BME 3300 design project; the heater has a thermal cutoff
